@@ -1,0 +1,197 @@
+/* ----------------------------------------------------------------- Footer -- */
+
+#mainFooter {
+	display: flex;
+	flex-direction: row;
+	height: var(--ss-footer-height);
+	margin: 0 auto;
+	text-align: center;
+	font-size: 0.8em;
+	letter-spacing: 0.01em;
+	min-width: var(--ss-min-width);
+    bottom: 0;
+}
+
+.game-info {
+	min-width: 70em;
+	padding: 1em 10em;
+}
+
+.game-info .eggIcon {
+	color: #FFF;
+	padding-top: 0.3em;
+}
+
+.game-info a {
+	color: var(--ss-black);
+}
+
+.game-info li {
+	font-weight: 600;
+}
+
+#mainFooter, .main-footer  {
+	width: 100%;
+}
+
+.main-footer {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--ss-space-lg);
+	margin-top: var(--ss-space-md);
+}
+
+#mainFooter > section {
+	flex: 1;
+}
+
+.main-footer--logo-blue-wiz-mini {
+    width: 4.5em;
+    opacity: .6;
+    vertical-align: middle;
+}
+
+#footer_links_panel {
+	margin-top: .7em;
+}
+
+#footer_links_panel a,
+#footer_links_panel button {
+	position: relative;
+	font-size: .8em;
+	color: var(--ss-blue3);
+	white-space: nowrap;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.footer-nav button {
+	margin: 0 var(--ss-space-sm);
+}
+
+.social-icons {
+    display: flex;
+}
+
+.social-icons .tool-tip {
+	margin: 0;
+}
+
+/* Sit the bubble just left of whichever icon is hovered or promoted. The
+   containing block is that icon's own .social-media wrapper, so right: 100%
+   puts the bubble's right edge on the icon's left edge, + room for the tail.
+   Centred on the icon so it stays inside the footer strip rather than reaching
+   the play buttons above. Width is deliberately generous: the copy has to fit
+   on two lines, and a narrower bubble wraps to three and grows taller. */
+.social-icons .tool-tip > span,
+.social-icons .tool-tip div.tool-tip--bubble {
+    width: 11em;
+    text-transform: uppercase;
+    left: auto;
+    right: calc(100% + 0.6em);
+    bottom: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    /* Drop the 4em floor from _vip.scss so the bubble hugs its text and stays
+       clear of the play buttons overhead. */
+    min-height: 0;
+}
+
+.social-icons .tool-tip > span:after, .social-icons .tool-tip div.tool-tip--bubble:after {
+	z-index: 1;
+    left: auto;
+    right: -0.55rem;
+    top: 50%;
+    bottom: auto;
+    width: 0;
+    height: 0;
+    min-height: 0;
+    background: none;
+    box-shadow: none;
+    border-radius: 0;
+    transform: translateY(-50%);
+    filter: drop-shadow(3px 3px 0 var(--ss-blue2));
+    border-top: 0.4rem solid transparent;
+    border-bottom: 0.4rem solid transparent;
+    border-left: 0.6rem solid var(--ss-white);
+    border-right: 0;
+}
+
+.social-icons section {
+    font-size: .6em;
+}
+
+.discord-bubble-img {
+    position: absolute;
+    left: -.1em;
+    bottom: -0.7em;
+    width: 3.4em;
+	height: auto;
+}
+
+/* Narrower bubble, so pull the image in to keep the text column the width it
+   was — otherwise the copy gains a wrapped line and the bubble grows taller. */
+.social-icons .tool-tip--image {
+    width: 3em;
+}
+
+.social-icons .discord-bubble-img {
+    width: 2.9em;
+}
+
+.social-icons .tool-tip--text {
+    padding: 0.35em 0.5em 0.35em 0em;
+}
+
+.discord .tool-tip div.tool-tip--bubble {
+	left: -2em;
+}
+.discord .tool-tip div.tool-tip--bubble:after {
+	left: 68%;
+}
+
+.tool-tip--image {
+    overflow: hidden;
+    border-radius: 1em;
+	width: 4.3em;
+}
+
+.tool-tip--text {
+	padding: 0.6em 0.5em 0.5em 0.5em;
+}
+
+.social_icon {
+	height: 3em;
+}
+
+.social_icons .icon-wrap {
+	height: var(--social-icons-dimen);
+	width: var(--social-icons-dimen);
+}
+
+.social-media a {
+	text-decoration: none;
+}
+
+.social-media a:hover {
+	color: var(--ss-white) !important;
+}
+
+.social_icons .fab,
+.social_icons .fas {
+	font-size: 1em;
+	line-height: 1.8;
+}
+
+/*-- One Signal position and size -- */
+.onesignal-bell-launcher-button {
+	width: 6.2vh !important;
+	height: 6.2vh !important;
+}
+
+#onesignal-bell-container {
+	bottom: 0.1vh !important;
+	right: 0.1vh !important;
+	display: none !important;
+}
